@@ -26,4 +26,6 @@ jobs:
           pip install pytest httpx
 
       - name: Run tests
+            - name: Build Docker image
+        run: docker build -t rag-api:test .
         run: python -m pytest tests/ -v
