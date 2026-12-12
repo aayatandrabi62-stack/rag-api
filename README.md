@@ -1,4 +1,10 @@
+\[!\[RAG API CI](https://github.com/aayatandrabi62-stack/rag-api/actions/workflows/test.yml/badge.svg)](https://github.com/aayatandrabi62-stack/rag-api/actions/workflows/test.yml)
+
+
+
 \# RAG API with FastAPI, ChromaDB, Ollama, Docker, and Kubernetes
+
+
 
 
 
